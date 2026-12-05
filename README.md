@@ -148,5 +148,5 @@ Crowd-Detection-System/
 ## Author & Project Information
 
 - **Project**: CrowdGuard AI — Real-Time Crowd Behavior Analysis & Early Hazard Prediction System
-- **Developer**: Tanay Singh
+- **Developer**: CSJMU
 - **Repository**: [https://github.com/tanay2906/Crowd-Detection-System.git](https://github.com/tanay2906/Crowd-Detection-System.git)
