@@ -148,7 +148,7 @@ class Database:
             if cursor.fetchone()[0] == 0:
                 cursor.execute("""
                     INSERT INTO users (username, role)
-                    VALUES ('Tanay Singh', 'Admin');
+                    VALUES ('CSJMU', 'Admin');
                 """)
 
             conn.commit()
